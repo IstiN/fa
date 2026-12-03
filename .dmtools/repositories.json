@@ -43,7 +43,8 @@
       {
         "repo": "IstiN/flutter_js_widget_runtime",
         "branch": "main",
-        "envVar": "FA_FLUTTER_JSR_DIR"
+        "envVar": "FA_FLUTTER_JSR_DIR",
+        "sparseExclude": ["example/widgets/three-*"]
       },
       {
         "repo": "IstiN/js_widget_runtime",
