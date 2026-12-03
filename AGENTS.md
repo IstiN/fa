@@ -88,3 +88,5 @@ flowchart TB
 4. **Long-Term Memory & Scripts**:
    - Umbrella-level cross-repo knowledge lives in `.fah/memory` in this repository (`IstiN/fa`, configured via `.fah/config.yaml`). Use `memory_search` before tasks and `memory_add` to record durable cross-repo architectural facts.
    - Helper scripts placed in `scripts/` and memory in `.fah/memory` are automatically committed and pushed back to `IstiN/fa` at the end of each `fa-universal` run.
+5. **Security & Repository Scope**:
+   - When asked about repositories in this project, inspect `./dependencies/` and `.dmtools/repositories.json` — never run `gh repo list` across the GitHub account/org or mention unrelated/private repositories in public issue/PR comments.
