@@ -69,6 +69,10 @@ flowchart TB
 
 ## Working Rules in the Umbrella Repo
 
+0. **Search Long-Term Memory Before Executing ANY Task**:
+   - Before starting work on any task — question, bug, refactor, or new feature — run `memory_search` for the relevant topic first.
+   - This avoids re-learning expensive facts: repo conventions, past decisions, verified capabilities, known gotchas, and cross-repo architecture notes are already recorded in `.fah/memory`.
+   - If a search returns nothing useful, proceed with normal inspection (repo `AGENTS.md` files, code), and afterwards use `memory_add` to record any durable fact you learned.
 1. **Inspect Sub-Repo Context First**:
    - Each repository under `dependencies/<repo>/` has its own `AGENTS.md` and quality gates (`scripts/pre-commit`, `crap4dart`, `crap4go`, etc.). Always read `dependencies/<repo>/AGENTS.md` when answering deep architectural questions or making changes in that repo.
 2. **Refreshing / Checking Out Dependencies**:
